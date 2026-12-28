@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T04:23:21-03:00",
+  "updatedAt": "2026-12-28T16:28:56-03:00",
   "date": "2026-12-28",
   "sourceMode": "operational",
   "metadata": {
@@ -23,9 +23,9 @@
       "name": "Manaus",
       "river": "Rio Negro / Amazonas",
       "basin": "Pontos críticos",
-      "current": 1882,
-      "delta7": 105,
-      "delta30": 297,
+      "current": 1884,
+      "delta7": 107,
+      "delta30": 299,
       "risk": "baixo",
       "mlt": 2032,
       "p95": 2405,
@@ -266,7 +266,7 @@
         },
         {
           "date": "2026-12-28",
-          "level": 1882,
+          "level": 1884,
           "mlt": 2032,
           "p05": 1567,
           "p95": 2405,
@@ -3188,7 +3188,7 @@
         },
         {
           "date": "2026-12-28",
-          "level": 1882,
+          "level": 1884,
           "mlt": 2032,
           "p05": 1567,
           "p95": 2405,
@@ -3203,9 +3203,9 @@
       "name": "Itacoatiara",
       "river": "Rio Amazonas",
       "basin": "Pontos críticos",
-      "current": 547,
-      "delta7": 90,
-      "delta30": 247,
+      "current": 551,
+      "delta7": 94,
+      "delta30": 251,
       "risk": "baixo",
       "mlt": 692,
       "p95": 1037,
@@ -3446,7 +3446,7 @@
         },
         {
           "date": "2026-12-28",
-          "level": 547,
+          "level": 551,
           "mlt": 692,
           "p05": 288,
           "p95": 1037,
@@ -3481,7 +3481,7 @@
         {
           "date": "2026-01-01",
           "level": 846,
-          "mlt": 723,
+          "mlt": 724,
           "p05": 300,
           "p95": 1053,
           "source": "real-ana-telemetria"
@@ -6368,7 +6368,7 @@
         },
         {
           "date": "2026-12-28",
-          "level": 547,
+          "level": 551,
           "mlt": 692,
           "p05": 288,
           "p95": 1037,
@@ -6383,9 +6383,9 @@
       "name": "Óbidos",
       "river": "Rio Amazonas",
       "basin": "Pontos críticos",
-      "current": 173,
-      "delta7": 62,
-      "delta30": 118,
+      "current": 175,
+      "delta7": 64,
+      "delta30": 120,
       "risk": "baixo",
       "mlt": 277,
       "p95": 509,
@@ -6626,7 +6626,7 @@
         },
         {
           "date": "2026-12-28",
-          "level": 173,
+          "level": 175,
           "mlt": 277,
           "p05": 23,
           "p95": 509,
@@ -9548,7 +9548,7 @@
         },
         {
           "date": "2026-12-28",
-          "level": 173,
+          "level": 175,
           "mlt": 277,
           "p05": 23,
           "p95": 509,
@@ -9563,9 +9563,9 @@
       "name": "Santarém",
       "river": "Rio Amazonas / Tapajós",
       "basin": "Pontos críticos",
-      "current": 222,
-      "delta7": 52,
-      "delta30": 92,
+      "current": 225,
+      "delta7": 55,
+      "delta30": 95,
       "risk": "baixo",
       "mlt": 305,
       "p95": 510,
@@ -9806,7 +9806,7 @@
         },
         {
           "date": "2026-12-28",
-          "level": 222,
+          "level": 225,
           "mlt": 305,
           "p05": 107,
           "p95": 510,
@@ -10018,7 +10018,7 @@
           "date": "2026-01-23",
           "level": 425,
           "mlt": 425,
-          "p05": 222,
+          "p05": 223,
           "p95": 577,
           "source": "real-ana-telemetria"
         },
@@ -12728,7 +12728,7 @@
         },
         {
           "date": "2026-12-28",
-          "level": 222,
+          "level": 225,
           "mlt": 305,
           "p05": 107,
           "p95": 510,
@@ -12745,35 +12745,35 @@
       "name": "Tabatinga",
       "river": "Solimões",
       "basin": "Solimões",
-      "current": 953,
-      "delta7": 35,
-      "delta30": 613,
+      "current": 965,
+      "delta7": 47,
+      "delta30": 625,
       "risk": "baixo",
-      "mlt": 802,
-      "p95": 1096,
+      "mlt": 803,
+      "p95": 1095,
       "p05": 360,
       "station_code": "10100000",
       "levels30d": [
         {
           "date": "2026-11-29",
           "level": 340,
-          "mlt": 616,
+          "mlt": 617,
           "p05": 173,
-          "p95": 985,
+          "p95": 984,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-11-30",
           "level": 352,
-          "mlt": 623,
-          "p05": 177,
+          "mlt": 625,
+          "p05": 178,
           "p95": 986,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-01",
           "level": 354,
-          "mlt": 630,
+          "mlt": 632,
           "p05": 180,
           "p95": 989,
           "source": "real-ana-telemetria"
@@ -12781,7 +12781,7 @@
         {
           "date": "2026-12-02",
           "level": 360,
-          "mlt": 637,
+          "mlt": 639,
           "p05": 181,
           "p95": 993,
           "source": "real-ana-telemetria"
@@ -12789,7 +12789,7 @@
         {
           "date": "2026-12-03",
           "level": 371,
-          "mlt": 645,
+          "mlt": 646,
           "p05": 190,
           "p95": 995,
           "source": "real-ana-telemetria"
@@ -12797,23 +12797,23 @@
         {
           "date": "2026-12-04",
           "level": 382,
-          "mlt": 651,
-          "p05": 197,
+          "mlt": 653,
+          "p05": 198,
           "p95": 1002,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-05",
           "level": 420,
-          "mlt": 658,
-          "p05": 202,
+          "mlt": 659,
+          "p05": 203,
           "p95": 1005,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-06",
           "level": 468,
-          "mlt": 664,
+          "mlt": 666,
           "p05": 210,
           "p95": 1006,
           "source": "real-ana-telemetria"
@@ -12821,7 +12821,7 @@
         {
           "date": "2026-12-07",
           "level": 524,
-          "mlt": 671,
+          "mlt": 672,
           "p05": 210,
           "p95": 1007,
           "source": "real-ana-telemetria"
@@ -12829,7 +12829,7 @@
         {
           "date": "2026-12-08",
           "level": 598,
-          "mlt": 677,
+          "mlt": 678,
           "p05": 210,
           "p95": 1010,
           "source": "real-ana-telemetria"
@@ -12837,15 +12837,15 @@
         {
           "date": "2026-12-09",
           "level": 660,
-          "mlt": 683,
-          "p05": 222,
+          "mlt": 685,
+          "p05": 224,
           "p95": 1015,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-10",
           "level": 714,
-          "mlt": 690,
+          "mlt": 691,
           "p05": 232,
           "p95": 1017,
           "source": "real-ana-telemetria"
@@ -12853,15 +12853,15 @@
         {
           "date": "2026-12-11",
           "level": 766,
-          "mlt": 696,
-          "p05": 240,
+          "mlt": 697,
+          "p05": 242,
           "p95": 1018,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-12",
           "level": 798,
-          "mlt": 703,
+          "mlt": 704,
           "p05": 246,
           "p95": 1020,
           "source": "real-ana-telemetria"
@@ -12869,7 +12869,7 @@
         {
           "date": "2026-12-13",
           "level": 820,
-          "mlt": 709,
+          "mlt": 710,
           "p05": 248,
           "p95": 1021,
           "source": "real-ana-telemetria"
@@ -12877,23 +12877,23 @@
         {
           "date": "2026-12-14",
           "level": 840,
-          "mlt": 715,
-          "p05": 252,
+          "mlt": 716,
+          "p05": 253,
           "p95": 1022,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-15",
           "level": 854,
-          "mlt": 721,
-          "p05": 261,
+          "mlt": 723,
+          "p05": 262,
           "p95": 1023,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-16",
           "level": 866,
-          "mlt": 728,
+          "mlt": 729,
           "p05": 268,
           "p95": 1023,
           "source": "real-ana-telemetria"
@@ -12901,15 +12901,15 @@
         {
           "date": "2026-12-17",
           "level": 881,
-          "mlt": 734,
-          "p05": 272,
+          "mlt": 735,
+          "p05": 273,
           "p95": 1023,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-18",
           "level": 894,
-          "mlt": 741,
+          "mlt": 742,
           "p05": 277,
           "p95": 1024,
           "source": "real-ana-telemetria"
@@ -12917,7 +12917,7 @@
         {
           "date": "2026-12-19",
           "level": 902,
-          "mlt": 747,
+          "mlt": 748,
           "p05": 285,
           "p95": 1026,
           "source": "real-ana-telemetria"
@@ -12925,15 +12925,15 @@
         {
           "date": "2026-12-20",
           "level": 912,
-          "mlt": 753,
+          "mlt": 754,
           "p05": 300,
-          "p95": 1033,
+          "p95": 1032,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-21",
           "level": 918,
-          "mlt": 760,
+          "mlt": 761,
           "p05": 311,
           "p95": 1041,
           "source": "real-ana-telemetria"
@@ -12941,7 +12941,7 @@
         {
           "date": "2026-12-22",
           "level": 927,
-          "mlt": 766,
+          "mlt": 767,
           "p05": 318,
           "p95": 1053,
           "source": "real-ana-telemetria"
@@ -12949,73 +12949,73 @@
         {
           "date": "2026-12-23",
           "level": 938,
-          "mlt": 772,
+          "mlt": 773,
           "p05": 326,
-          "p95": 1064,
+          "p95": 1063,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-24",
           "level": 948,
-          "mlt": 778,
+          "mlt": 779,
           "p05": 338,
           "p95": 1075,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-25",
-          "level": 953,
-          "mlt": 784,
-          "p05": 348,
+          "level": 954,
+          "mlt": 785,
+          "p05": 350,
           "p95": 1079,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-26",
-          "level": 953,
-          "mlt": 790,
+          "level": 957,
+          "mlt": 791,
           "p05": 353,
           "p95": 1084,
-          "source": "real-ana-telemetria-filled"
+          "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-27",
-          "level": 953,
-          "mlt": 796,
+          "level": 962,
+          "mlt": 797,
           "p05": 355,
           "p95": 1088,
-          "source": "real-ana-telemetria-filled"
+          "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-28",
-          "level": 953,
-          "mlt": 802,
+          "level": 965,
+          "mlt": 803,
           "p05": 360,
-          "p95": 1096,
-          "source": "real-ana-telemetria-filled"
+          "p95": 1095,
+          "source": "real-ana-telemetria"
         }
       ],
       "levels12m": [
         {
           "date": "2025-12-29",
           "level": 754,
-          "mlt": 807,
+          "mlt": 808,
           "p05": 366,
-          "p95": 1102,
+          "p95": 1101,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2025-12-30",
           "level": 736,
-          "mlt": 813,
+          "mlt": 814,
           "p05": 368,
-          "p95": 1113,
+          "p95": 1111,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2025-12-31",
           "level": 724,
-          "mlt": 818,
+          "mlt": 819,
           "p05": 371,
           "p95": 1121,
           "source": "real-ana-telemetria"
@@ -13023,7 +13023,7 @@
         {
           "date": "2026-01-01",
           "level": 712,
-          "mlt": 823,
+          "mlt": 824,
           "p05": 375,
           "p95": 1121,
           "source": "real-ana-telemetria"
@@ -13039,7 +13039,7 @@
         {
           "date": "2026-01-03",
           "level": 692,
-          "mlt": 833,
+          "mlt": 834,
           "p05": 380,
           "p95": 1123,
           "source": "real-ana-telemetria"
@@ -13047,7 +13047,7 @@
         {
           "date": "2026-01-04",
           "level": 678,
-          "mlt": 838,
+          "mlt": 839,
           "p05": 380,
           "p95": 1125,
           "source": "real-ana-telemetria"
@@ -13063,7 +13063,7 @@
         {
           "date": "2026-01-06",
           "level": 666,
-          "mlt": 847,
+          "mlt": 848,
           "p05": 380,
           "p95": 1127,
           "source": "real-ana-telemetria"
@@ -13079,9 +13079,9 @@
         {
           "date": "2026-01-08",
           "level": 678,
-          "mlt": 856,
-          "p05": 384,
-          "p95": 1132,
+          "mlt": 857,
+          "p05": 385,
+          "p95": 1131,
           "source": "real-ana-telemetria"
         },
         {
@@ -13089,14 +13089,14 @@
           "level": 688,
           "mlt": 861,
           "p05": 387,
-          "p95": 1134,
+          "p95": 1133,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-01-10",
           "level": 702,
-          "mlt": 865,
-          "p05": 392,
+          "mlt": 866,
+          "p05": 394,
           "p95": 1135,
           "source": "real-ana-telemetria"
         },
@@ -13104,23 +13104,23 @@
           "date": "2026-01-11",
           "level": 715,
           "mlt": 869,
-          "p05": 406,
-          "p95": 1140,
+          "p05": 408,
+          "p95": 1139,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-01-12",
           "level": 736,
           "mlt": 873,
-          "p05": 432,
-          "p95": 1141,
+          "p05": 439,
+          "p95": 1140,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-01-13",
           "level": 763,
           "mlt": 877,
-          "p05": 470,
+          "p05": 473,
           "p95": 1144,
           "source": "real-ana-telemetria"
         },
@@ -13128,7 +13128,7 @@
           "date": "2026-01-14",
           "level": 785,
           "mlt": 880,
-          "p05": 487,
+          "p05": 488,
           "p95": 1146,
           "source": "real-ana-telemetria"
         },
@@ -13136,7 +13136,7 @@
           "date": "2026-01-15",
           "level": 814,
           "mlt": 883,
-          "p05": 496,
+          "p05": 497,
           "p95": 1149,
           "source": "real-ana-telemetria"
         },
@@ -13151,7 +13151,7 @@
         {
           "date": "2026-01-17",
           "level": 868,
-          "mlt": 889,
+          "mlt": 890,
           "p05": 505,
           "p95": 1153,
           "source": "real-ana-telemetria"
@@ -13160,7 +13160,7 @@
           "date": "2026-01-18",
           "level": 898,
           "mlt": 893,
-          "p05": 510,
+          "p05": 512,
           "p95": 1156,
           "source": "real-ana-telemetria"
         },
@@ -13207,16 +13207,16 @@
         {
           "date": "2026-01-24",
           "level": 982,
-          "mlt": 910,
-          "p05": 526,
+          "mlt": 911,
+          "p05": 527,
           "p95": 1164,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-01-25",
           "level": 990,
-          "mlt": 913,
-          "p05": 533,
+          "mlt": 914,
+          "p05": 534,
           "p95": 1165,
           "source": "real-ana-telemetria"
         },
@@ -13224,7 +13224,7 @@
           "date": "2026-01-26",
           "level": 1000,
           "mlt": 916,
-          "p05": 539,
+          "p05": 540,
           "p95": 1165,
           "source": "real-ana-telemetria"
         },
@@ -15663,15 +15663,15 @@
         {
           "date": "2026-11-27",
           "level": 309,
-          "mlt": 600,
-          "p05": 164,
-          "p95": 980,
+          "mlt": 602,
+          "p05": 165,
+          "p95": 979,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-11-28",
           "level": 317,
-          "mlt": 608,
+          "mlt": 610,
           "p05": 169,
           "p95": 983,
           "source": "real-ana-telemetria"
@@ -15679,23 +15679,23 @@
         {
           "date": "2026-11-29",
           "level": 340,
-          "mlt": 616,
+          "mlt": 617,
           "p05": 173,
-          "p95": 985,
+          "p95": 984,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-11-30",
           "level": 352,
-          "mlt": 623,
-          "p05": 177,
+          "mlt": 625,
+          "p05": 178,
           "p95": 986,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-01",
           "level": 354,
-          "mlt": 630,
+          "mlt": 632,
           "p05": 180,
           "p95": 989,
           "source": "real-ana-telemetria"
@@ -15703,7 +15703,7 @@
         {
           "date": "2026-12-02",
           "level": 360,
-          "mlt": 637,
+          "mlt": 639,
           "p05": 181,
           "p95": 993,
           "source": "real-ana-telemetria"
@@ -15711,7 +15711,7 @@
         {
           "date": "2026-12-03",
           "level": 371,
-          "mlt": 645,
+          "mlt": 646,
           "p05": 190,
           "p95": 995,
           "source": "real-ana-telemetria"
@@ -15719,23 +15719,23 @@
         {
           "date": "2026-12-04",
           "level": 382,
-          "mlt": 651,
-          "p05": 197,
+          "mlt": 653,
+          "p05": 198,
           "p95": 1002,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-05",
           "level": 420,
-          "mlt": 658,
-          "p05": 202,
+          "mlt": 659,
+          "p05": 203,
           "p95": 1005,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-06",
           "level": 468,
-          "mlt": 664,
+          "mlt": 666,
           "p05": 210,
           "p95": 1006,
           "source": "real-ana-telemetria"
@@ -15743,7 +15743,7 @@
         {
           "date": "2026-12-07",
           "level": 524,
-          "mlt": 671,
+          "mlt": 672,
           "p05": 210,
           "p95": 1007,
           "source": "real-ana-telemetria"
@@ -15751,7 +15751,7 @@
         {
           "date": "2026-12-08",
           "level": 598,
-          "mlt": 677,
+          "mlt": 678,
           "p05": 210,
           "p95": 1010,
           "source": "real-ana-telemetria"
@@ -15759,15 +15759,15 @@
         {
           "date": "2026-12-09",
           "level": 660,
-          "mlt": 683,
-          "p05": 222,
+          "mlt": 685,
+          "p05": 224,
           "p95": 1015,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-10",
           "level": 714,
-          "mlt": 690,
+          "mlt": 691,
           "p05": 232,
           "p95": 1017,
           "source": "real-ana-telemetria"
@@ -15775,15 +15775,15 @@
         {
           "date": "2026-12-11",
           "level": 766,
-          "mlt": 696,
-          "p05": 240,
+          "mlt": 697,
+          "p05": 242,
           "p95": 1018,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-12",
           "level": 798,
-          "mlt": 703,
+          "mlt": 704,
           "p05": 246,
           "p95": 1020,
           "source": "real-ana-telemetria"
@@ -15791,7 +15791,7 @@
         {
           "date": "2026-12-13",
           "level": 820,
-          "mlt": 709,
+          "mlt": 710,
           "p05": 248,
           "p95": 1021,
           "source": "real-ana-telemetria"
@@ -15799,23 +15799,23 @@
         {
           "date": "2026-12-14",
           "level": 840,
-          "mlt": 715,
-          "p05": 252,
+          "mlt": 716,
+          "p05": 253,
           "p95": 1022,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-15",
           "level": 854,
-          "mlt": 721,
-          "p05": 261,
+          "mlt": 723,
+          "p05": 262,
           "p95": 1023,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-16",
           "level": 866,
-          "mlt": 728,
+          "mlt": 729,
           "p05": 268,
           "p95": 1023,
           "source": "real-ana-telemetria"
@@ -15823,15 +15823,15 @@
         {
           "date": "2026-12-17",
           "level": 881,
-          "mlt": 734,
-          "p05": 272,
+          "mlt": 735,
+          "p05": 273,
           "p95": 1023,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-18",
           "level": 894,
-          "mlt": 741,
+          "mlt": 742,
           "p05": 277,
           "p95": 1024,
           "source": "real-ana-telemetria"
@@ -15839,7 +15839,7 @@
         {
           "date": "2026-12-19",
           "level": 902,
-          "mlt": 747,
+          "mlt": 748,
           "p05": 285,
           "p95": 1026,
           "source": "real-ana-telemetria"
@@ -15847,15 +15847,15 @@
         {
           "date": "2026-12-20",
           "level": 912,
-          "mlt": 753,
+          "mlt": 754,
           "p05": 300,
-          "p95": 1033,
+          "p95": 1032,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-21",
           "level": 918,
-          "mlt": 760,
+          "mlt": 761,
           "p05": 311,
           "p95": 1041,
           "source": "real-ana-telemetria"
@@ -15863,7 +15863,7 @@
         {
           "date": "2026-12-22",
           "level": 927,
-          "mlt": 766,
+          "mlt": 767,
           "p05": 318,
           "p95": 1053,
           "source": "real-ana-telemetria"
@@ -15871,50 +15871,50 @@
         {
           "date": "2026-12-23",
           "level": 938,
-          "mlt": 772,
+          "mlt": 773,
           "p05": 326,
-          "p95": 1064,
+          "p95": 1063,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-24",
           "level": 948,
-          "mlt": 778,
+          "mlt": 779,
           "p05": 338,
           "p95": 1075,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-25",
-          "level": 953,
-          "mlt": 784,
-          "p05": 348,
+          "level": 954,
+          "mlt": 785,
+          "p05": 350,
           "p95": 1079,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-26",
-          "level": 953,
-          "mlt": 790,
+          "level": 957,
+          "mlt": 791,
           "p05": 353,
           "p95": 1084,
-          "source": "real-ana-telemetria-filled"
+          "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-27",
-          "level": 953,
-          "mlt": 796,
+          "level": 962,
+          "mlt": 797,
           "p05": 355,
           "p95": 1088,
-          "source": "real-ana-telemetria-filled"
+          "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-28",
-          "level": 953,
-          "mlt": 802,
+          "level": 965,
+          "mlt": 803,
           "p05": 360,
-          "p95": 1096,
-          "source": "real-ana-telemetria-filled"
+          "p95": 1095,
+          "source": "real-ana-telemetria"
         }
       ],
       "source": "real-ana-telemetria",
@@ -15925,9 +15925,9 @@
       "name": "Porto Velho",
       "river": "Madeira",
       "basin": "Madeira",
-      "current": 781,
-      "delta7": 11,
-      "delta30": 421,
+      "current": 778,
+      "delta7": 8,
+      "delta30": 418,
       "risk": "baixo",
       "mlt": 948,
       "p95": 1395,
@@ -16168,7 +16168,7 @@
         },
         {
           "date": "2026-12-28",
-          "level": 781,
+          "level": 778,
           "mlt": 948,
           "p05": 467,
           "p95": 1395,
@@ -16347,7 +16347,7 @@
         {
           "date": "2026-01-19",
           "level": 1263,
-          "mlt": 1156,
+          "mlt": 1155,
           "p05": 740,
           "p95": 1525,
           "source": "real-ana-telemetria"
@@ -16363,7 +16363,7 @@
         {
           "date": "2026-01-21",
           "level": 1267,
-          "mlt": 1175,
+          "mlt": 1174,
           "p05": 748,
           "p95": 1535,
           "source": "real-ana-telemetria"
@@ -16388,7 +16388,7 @@
           "date": "2026-01-24",
           "level": 1244,
           "mlt": 1203,
-          "p05": 780,
+          "p05": 778,
           "p95": 1557,
           "source": "real-ana-telemetria"
         },
@@ -19090,7 +19090,7 @@
         },
         {
           "date": "2026-12-28",
-          "level": 781,
+          "level": 778,
           "mlt": 948,
           "p05": 467,
           "p95": 1395,
@@ -19105,9 +19105,9 @@
       "name": "Itaituba",
       "river": "Tapajós",
       "basin": "Tapajós",
-      "current": 340,
-      "delta7": 5,
-      "delta30": 79,
+      "current": 339,
+      "delta7": 4,
+      "delta30": 78,
       "risk": "baixo",
       "mlt": 412,
       "p95": 597,
@@ -19348,7 +19348,7 @@
         },
         {
           "date": "2026-12-28",
-          "level": 340,
+          "level": 339,
           "mlt": 412,
           "p05": 211,
           "p95": 597,
@@ -19560,7 +19560,7 @@
           "date": "2026-01-23",
           "level": 540,
           "mlt": 558,
-          "p05": 339,
+          "p05": 338,
           "p95": 770,
           "source": "real-ana-telemetria"
         },
@@ -22270,7 +22270,7 @@
         },
         {
           "date": "2026-12-28",
-          "level": 340,
+          "level": 339,
           "mlt": 412,
           "p05": 211,
           "p95": 597,
@@ -22285,51 +22285,51 @@
       "name": "Lábrea",
       "river": "Purus",
       "basin": "Purus",
-      "current": 1017,
-      "delta7": -64,
-      "delta30": 527,
-      "risk": "baixo",
-      "mlt": 1273,
+      "current": 108,
+      "delta7": -973,
+      "delta30": -382,
+      "risk": "atenção",
+      "mlt": 1270,
       "p95": 1823,
-      "p05": 560,
+      "p05": 554,
       "station_code": "13870000",
       "levels30d": [
         {
           "date": "2026-11-29",
           "level": 490,
-          "mlt": 841,
+          "mlt": 840,
           "p05": 424,
-          "p95": 1519,
+          "p95": 1518,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-11-30",
           "level": 490,
-          "mlt": 855,
-          "p05": 427,
+          "mlt": 853,
+          "p05": 424,
           "p95": 1545,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-01",
           "level": 488,
-          "mlt": 868,
-          "p05": 436,
+          "mlt": 867,
+          "p05": 432,
           "p95": 1561,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-02",
           "level": 484,
-          "mlt": 882,
-          "p05": 443,
+          "mlt": 880,
+          "p05": 440,
           "p95": 1576,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-03",
           "level": 486,
-          "mlt": 896,
+          "mlt": 894,
           "p05": 444,
           "p95": 1593,
           "source": "real-ana-telemetria"
@@ -22337,87 +22337,87 @@
         {
           "date": "2026-12-04",
           "level": 483,
-          "mlt": 910,
-          "p05": 447,
+          "mlt": 908,
+          "p05": 444,
           "p95": 1610,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-05",
           "level": 488,
-          "mlt": 922,
-          "p05": 454,
+          "mlt": 921,
+          "p05": 447,
           "p95": 1624,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-06",
           "level": 504,
-          "mlt": 937,
-          "p05": 460,
+          "mlt": 935,
+          "p05": 455,
           "p95": 1640,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-07",
           "level": 530,
-          "mlt": 951,
-          "p05": 461,
+          "mlt": 949,
+          "p05": 460,
           "p95": 1654,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-08",
           "level": 552,
-          "mlt": 965,
-          "p05": 462,
+          "mlt": 963,
+          "p05": 461,
           "p95": 1668,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-09",
           "level": 584,
-          "mlt": 979,
-          "p05": 464,
-          "p95": 1680,
+          "mlt": 977,
+          "p05": 462,
+          "p95": 1679,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-10",
           "level": 616,
-          "mlt": 993,
+          "mlt": 992,
           "p05": 464,
-          "p95": 1687,
+          "p95": 1686,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-11",
           "level": 646,
-          "mlt": 1007,
-          "p05": 465,
+          "mlt": 1005,
+          "p05": 464,
           "p95": 1700,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-12",
           "level": 674,
-          "mlt": 1022,
-          "p05": 466,
-          "p95": 1707,
+          "mlt": 1020,
+          "p05": 465,
+          "p95": 1706,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-13",
           "level": 714,
-          "mlt": 1037,
-          "p05": 467,
+          "mlt": 1035,
+          "p05": 466,
           "p95": 1717,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-14",
           "level": 830,
-          "mlt": 1051,
+          "mlt": 1049,
           "p05": 467,
           "p95": 1723,
           "source": "real-ana-telemetria"
@@ -22425,63 +22425,63 @@
         {
           "date": "2026-12-15",
           "level": 927,
-          "mlt": 1066,
-          "p05": 470,
-          "p95": 1733,
+          "mlt": 1064,
+          "p05": 468,
+          "p95": 1732,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-16",
           "level": 948,
-          "mlt": 1080,
-          "p05": 471,
+          "mlt": 1078,
+          "p05": 470,
           "p95": 1739,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-17",
           "level": 1008,
-          "mlt": 1096,
-          "p05": 478,
-          "p95": 1749,
+          "mlt": 1094,
+          "p05": 474,
+          "p95": 1748,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-18",
           "level": 1046,
-          "mlt": 1111,
-          "p05": 483,
+          "mlt": 1109,
+          "p05": 480,
           "p95": 1752,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-19",
           "level": 1066,
-          "mlt": 1126,
-          "p05": 486,
+          "mlt": 1124,
+          "p05": 484,
           "p95": 1755,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-20",
           "level": 1079,
-          "mlt": 1143,
-          "p05": 488,
+          "mlt": 1141,
+          "p05": 487,
           "p95": 1759,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-21",
           "level": 1081,
-          "mlt": 1160,
-          "p05": 489,
+          "mlt": 1158,
+          "p05": 488,
           "p95": 1762,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-22",
           "level": 1077,
-          "mlt": 1176,
+          "mlt": 1174,
           "p05": 490,
           "p95": 1764,
           "source": "real-ana-telemetria"
@@ -22489,7 +22489,7 @@
         {
           "date": "2026-12-23",
           "level": 1066,
-          "mlt": 1192,
+          "mlt": 1189,
           "p05": 491,
           "p95": 1772,
           "source": "real-ana-telemetria"
@@ -22497,282 +22497,282 @@
         {
           "date": "2026-12-24",
           "level": 1054,
-          "mlt": 1208,
-          "p05": 498,
+          "mlt": 1205,
+          "p05": 492,
           "p95": 1784,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-25",
           "level": 1044,
-          "mlt": 1223,
-          "p05": 510,
-          "p95": 1791,
+          "mlt": 1221,
+          "p05": 503,
+          "p95": 1790,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-26",
           "level": 1033,
-          "mlt": 1240,
-          "p05": 526,
+          "mlt": 1238,
+          "p05": 517,
           "p95": 1806,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-27",
           "level": 1017,
-          "mlt": 1257,
-          "p05": 544,
-          "p95": 1818,
+          "mlt": 1254,
+          "p05": 534,
+          "p95": 1817,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-28",
-          "level": 1017,
-          "mlt": 1273,
-          "p05": 560,
+          "level": 108,
+          "mlt": 1270,
+          "p05": 554,
           "p95": 1823,
-          "source": "real-ana-telemetria-filled"
+          "source": "real-ana-telemetria"
         }
       ],
       "levels12m": [
         {
           "date": "2025-12-29",
           "level": 1651,
-          "mlt": 1291,
-          "p05": 574,
-          "p95": 1836,
+          "mlt": 1289,
+          "p05": 568,
+          "p95": 1835,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2025-12-30",
           "level": 1662,
-          "mlt": 1309,
-          "p05": 585,
+          "mlt": 1306,
+          "p05": 584,
           "p95": 1845,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2025-12-31",
           "level": 1670,
-          "mlt": 1326,
-          "p05": 612,
+          "mlt": 1324,
+          "p05": 596,
           "p95": 1860,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-01-01",
           "level": 1679,
-          "mlt": 1345,
-          "p05": 638,
+          "mlt": 1343,
+          "p05": 625,
           "p95": 1876,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-01-02",
           "level": 1688,
-          "mlt": 1366,
-          "p05": 670,
+          "mlt": 1363,
+          "p05": 658,
           "p95": 1896,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-01-03",
           "level": 1701,
-          "mlt": 1385,
-          "p05": 698,
-          "p95": 1928,
+          "mlt": 1382,
+          "p05": 687,
+          "p95": 1927,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-01-04",
           "level": 1715,
-          "mlt": 1404,
-          "p05": 705,
+          "mlt": 1401,
+          "p05": 702,
           "p95": 1938,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-01-05",
           "level": 1727,
-          "mlt": 1423,
-          "p05": 712,
+          "mlt": 1420,
+          "p05": 709,
           "p95": 1939,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-01-06",
           "level": 1742,
-          "mlt": 1443,
-          "p05": 744,
+          "mlt": 1439,
+          "p05": 740,
           "p95": 1940,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-01-07",
           "level": 1755,
-          "mlt": 1462,
-          "p05": 781,
+          "mlt": 1458,
+          "p05": 773,
           "p95": 1942,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-01-08",
           "level": 1772,
-          "mlt": 1480,
-          "p05": 816,
+          "mlt": 1477,
+          "p05": 811,
           "p95": 1943,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-01-09",
           "level": 1784,
-          "mlt": 1498,
-          "p05": 844,
+          "mlt": 1495,
+          "p05": 831,
           "p95": 1948,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-01-10",
           "level": 1804,
-          "mlt": 1517,
-          "p05": 881,
+          "mlt": 1514,
+          "p05": 868,
           "p95": 1959,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-01-11",
           "level": 1822,
-          "mlt": 1537,
-          "p05": 910,
-          "p95": 1968,
+          "mlt": 1533,
+          "p05": 901,
+          "p95": 1967,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-01-12",
           "level": 1840,
-          "mlt": 1554,
-          "p05": 928,
+          "mlt": 1550,
+          "p05": 927,
           "p95": 1977,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-01-13",
           "level": 1857,
-          "mlt": 1571,
-          "p05": 960,
+          "mlt": 1568,
+          "p05": 952,
           "p95": 1987,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-01-14",
           "level": 1874,
-          "mlt": 1587,
-          "p05": 982,
+          "mlt": 1583,
+          "p05": 978,
           "p95": 1996,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-01-15",
           "level": 1880,
-          "mlt": 1603,
-          "p05": 1005,
-          "p95": 2006,
+          "mlt": 1599,
+          "p05": 1002,
+          "p95": 2005,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-01-16",
           "level": 1904,
-          "mlt": 1619,
-          "p05": 1030,
-          "p95": 2015,
+          "mlt": 1615,
+          "p05": 1028,
+          "p95": 2014,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-01-17",
           "level": 1919,
-          "mlt": 1635,
-          "p05": 1049,
-          "p95": 2026,
+          "mlt": 1631,
+          "p05": 1045,
+          "p95": 2025,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-01-18",
           "level": 1935,
-          "mlt": 1650,
-          "p05": 1066,
+          "mlt": 1646,
+          "p05": 1064,
           "p95": 2035,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-01-19",
           "level": 1948,
-          "mlt": 1664,
-          "p05": 1080,
+          "mlt": 1661,
+          "p05": 1078,
           "p95": 2040,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-01-20",
           "level": 1961,
-          "mlt": 1679,
-          "p05": 1102,
+          "mlt": 1675,
+          "p05": 1100,
           "p95": 2045,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-01-21",
           "level": 1970,
-          "mlt": 1693,
-          "p05": 1126,
+          "mlt": 1689,
+          "p05": 1120,
           "p95": 2049,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-01-22",
           "level": 1983,
-          "mlt": 1706,
-          "p05": 1143,
+          "mlt": 1702,
+          "p05": 1137,
           "p95": 2053,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-01-23",
           "level": 1992,
-          "mlt": 1720,
-          "p05": 1175,
-          "p95": 2057,
+          "mlt": 1716,
+          "p05": 1165,
+          "p95": 2056,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-01-24",
           "level": 2000,
-          "mlt": 1733,
-          "p05": 1202,
+          "mlt": 1729,
+          "p05": 1196,
           "p95": 2059,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-01-25",
           "level": 2010,
-          "mlt": 1746,
-          "p05": 1233,
+          "mlt": 1742,
+          "p05": 1225,
           "p95": 2061,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-01-26",
           "level": 2018,
-          "mlt": 1758,
-          "p05": 1263,
+          "mlt": 1754,
+          "p05": 1256,
           "p95": 2063,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-01-27",
           "level": 2031,
-          "mlt": 1771,
-          "p05": 1293,
+          "mlt": 1767,
+          "p05": 1283,
           "p95": 2065,
           "source": "real-ana-telemetria"
         },
@@ -25211,47 +25211,47 @@
         {
           "date": "2026-11-28",
           "level": 491,
-          "mlt": 827,
-          "p05": 423,
+          "mlt": 826,
+          "p05": 422,
           "p95": 1498,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-11-29",
           "level": 490,
-          "mlt": 841,
+          "mlt": 840,
           "p05": 424,
-          "p95": 1519,
+          "p95": 1518,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-11-30",
           "level": 490,
-          "mlt": 855,
-          "p05": 427,
+          "mlt": 853,
+          "p05": 424,
           "p95": 1545,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-01",
           "level": 488,
-          "mlt": 868,
-          "p05": 436,
+          "mlt": 867,
+          "p05": 432,
           "p95": 1561,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-02",
           "level": 484,
-          "mlt": 882,
-          "p05": 443,
+          "mlt": 880,
+          "p05": 440,
           "p95": 1576,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-03",
           "level": 486,
-          "mlt": 896,
+          "mlt": 894,
           "p05": 444,
           "p95": 1593,
           "source": "real-ana-telemetria"
@@ -25259,87 +25259,87 @@
         {
           "date": "2026-12-04",
           "level": 483,
-          "mlt": 910,
-          "p05": 447,
+          "mlt": 908,
+          "p05": 444,
           "p95": 1610,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-05",
           "level": 488,
-          "mlt": 922,
-          "p05": 454,
+          "mlt": 921,
+          "p05": 447,
           "p95": 1624,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-06",
           "level": 504,
-          "mlt": 937,
-          "p05": 460,
+          "mlt": 935,
+          "p05": 455,
           "p95": 1640,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-07",
           "level": 530,
-          "mlt": 951,
-          "p05": 461,
+          "mlt": 949,
+          "p05": 460,
           "p95": 1654,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-08",
           "level": 552,
-          "mlt": 965,
-          "p05": 462,
+          "mlt": 963,
+          "p05": 461,
           "p95": 1668,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-09",
           "level": 584,
-          "mlt": 979,
-          "p05": 464,
-          "p95": 1680,
+          "mlt": 977,
+          "p05": 462,
+          "p95": 1679,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-10",
           "level": 616,
-          "mlt": 993,
+          "mlt": 992,
           "p05": 464,
-          "p95": 1687,
+          "p95": 1686,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-11",
           "level": 646,
-          "mlt": 1007,
-          "p05": 465,
+          "mlt": 1005,
+          "p05": 464,
           "p95": 1700,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-12",
           "level": 674,
-          "mlt": 1022,
-          "p05": 466,
-          "p95": 1707,
+          "mlt": 1020,
+          "p05": 465,
+          "p95": 1706,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-13",
           "level": 714,
-          "mlt": 1037,
-          "p05": 467,
+          "mlt": 1035,
+          "p05": 466,
           "p95": 1717,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-14",
           "level": 830,
-          "mlt": 1051,
+          "mlt": 1049,
           "p05": 467,
           "p95": 1723,
           "source": "real-ana-telemetria"
@@ -25347,63 +25347,63 @@
         {
           "date": "2026-12-15",
           "level": 927,
-          "mlt": 1066,
-          "p05": 470,
-          "p95": 1733,
+          "mlt": 1064,
+          "p05": 468,
+          "p95": 1732,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-16",
           "level": 948,
-          "mlt": 1080,
-          "p05": 471,
+          "mlt": 1078,
+          "p05": 470,
           "p95": 1739,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-17",
           "level": 1008,
-          "mlt": 1096,
-          "p05": 478,
-          "p95": 1749,
+          "mlt": 1094,
+          "p05": 474,
+          "p95": 1748,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-18",
           "level": 1046,
-          "mlt": 1111,
-          "p05": 483,
+          "mlt": 1109,
+          "p05": 480,
           "p95": 1752,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-19",
           "level": 1066,
-          "mlt": 1126,
-          "p05": 486,
+          "mlt": 1124,
+          "p05": 484,
           "p95": 1755,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-20",
           "level": 1079,
-          "mlt": 1143,
-          "p05": 488,
+          "mlt": 1141,
+          "p05": 487,
           "p95": 1759,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-21",
           "level": 1081,
-          "mlt": 1160,
-          "p05": 489,
+          "mlt": 1158,
+          "p05": 488,
           "p95": 1762,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-22",
           "level": 1077,
-          "mlt": 1176,
+          "mlt": 1174,
           "p05": 490,
           "p95": 1764,
           "source": "real-ana-telemetria"
@@ -25411,7 +25411,7 @@
         {
           "date": "2026-12-23",
           "level": 1066,
-          "mlt": 1192,
+          "mlt": 1189,
           "p05": 491,
           "p95": 1772,
           "source": "real-ana-telemetria"
@@ -25419,42 +25419,42 @@
         {
           "date": "2026-12-24",
           "level": 1054,
-          "mlt": 1208,
-          "p05": 498,
+          "mlt": 1205,
+          "p05": 492,
           "p95": 1784,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-25",
           "level": 1044,
-          "mlt": 1223,
-          "p05": 510,
-          "p95": 1791,
+          "mlt": 1221,
+          "p05": 503,
+          "p95": 1790,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-26",
           "level": 1033,
-          "mlt": 1240,
-          "p05": 526,
+          "mlt": 1238,
+          "p05": 517,
           "p95": 1806,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-27",
           "level": 1017,
-          "mlt": 1257,
-          "p05": 544,
-          "p95": 1818,
+          "mlt": 1254,
+          "p05": 534,
+          "p95": 1817,
           "source": "real-ana-telemetria"
         },
         {
           "date": "2026-12-28",
-          "level": 1017,
-          "mlt": 1273,
-          "p05": 560,
+          "level": 108,
+          "mlt": 1270,
+          "p05": 554,
           "p95": 1823,
-          "source": "real-ana-telemetria-filled"
+          "source": "real-ana-telemetria"
         }
       ],
       "source": "real-ana-telemetria",
@@ -25465,9 +25465,9 @@
       "name": "Barcelos",
       "river": "Rio Negro",
       "basin": "Negro",
-      "current": 315,
-      "delta7": -36,
-      "delta30": 62,
+      "current": 312,
+      "delta7": -39,
+      "delta30": 59,
       "risk": "baixo",
       "mlt": 398,
       "p95": 565,
@@ -25708,7 +25708,7 @@
         },
         {
           "date": "2026-12-28",
-          "level": 315,
+          "level": 312,
           "mlt": 398,
           "p05": 251,
           "p95": 565,
@@ -28630,7 +28630,7 @@
         },
         {
           "date": "2026-12-28",
-          "level": 315,
+          "level": 312,
           "mlt": 398,
           "p05": 251,
           "p95": 565,
@@ -28645,9 +28645,9 @@
       "name": "Altamira",
       "river": "Rio Xingu",
       "basin": "Xingu",
-      "current": 558,
-      "delta7": -17,
-      "delta30": -28,
+      "current": 563,
+      "delta7": -12,
+      "delta30": -23,
       "risk": "baixo",
       "mlt": 557,
       "p95": 743,
@@ -28745,7 +28745,7 @@
         {
           "date": "2026-12-10",
           "level": 522,
-          "mlt": 498,
+          "mlt": 499,
           "p05": 258,
           "p95": 673,
           "source": "real-ana-telemetria"
@@ -28888,7 +28888,7 @@
         },
         {
           "date": "2026-12-28",
-          "level": 558,
+          "level": 563,
           "mlt": 557,
           "p05": 274,
           "p95": 743,
@@ -31667,7 +31667,7 @@
         {
           "date": "2026-12-10",
           "level": 522,
-          "mlt": 498,
+          "mlt": 499,
           "p05": 258,
           "p95": 673,
           "source": "real-ana-telemetria"
@@ -31810,7 +31810,7 @@
         },
         {
           "date": "2026-12-28",
-          "level": 558,
+          "level": 563,
           "mlt": 557,
           "p05": 274,
           "p95": 743,
